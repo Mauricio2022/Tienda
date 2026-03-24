@@ -1,0 +1,1 @@
+<?php class Conexion { public static function conectar() { $c = new mysqli('localhost', 'root', '', 'tienda_moderna'); $c->set_charset('utf8mb4'); return $c; } } ?>

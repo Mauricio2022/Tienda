@@ -1,0 +1,496 @@
+[01-Mar-2026 20:17:09 UTC] PHP Warning:  Undefined array key "carrito" in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 82
+[01-Mar-2026 20:17:09 UTC] PHP Stack trace:
+[01-Mar-2026 20:17:09 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[01-Mar-2026 20:17:09 UTC] PHP   2. TiendaController->obtenerCarritoAjax() C:\wamp64\www\tienda2\index.php:57
+[01-Mar-2026 20:17:09 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in C:\wamp64\www\tienda2\controllers\TiendaController.php:82
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(57): TiendaController->obtenerCarritoAjax()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 82
+[01-Mar-2026 20:17:13 UTC] PHP Warning:  Undefined array key "carrito" in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 82
+[01-Mar-2026 20:17:13 UTC] PHP Stack trace:
+[01-Mar-2026 20:17:13 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[01-Mar-2026 20:17:13 UTC] PHP   2. TiendaController->obtenerCarritoAjax() C:\wamp64\www\tienda2\index.php:57
+[01-Mar-2026 20:17:13 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in C:\wamp64\www\tienda2\controllers\TiendaController.php:82
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(57): TiendaController->obtenerCarritoAjax()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 82
+[01-Mar-2026 20:25:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::obtenerDetallesPedido() in C:\wamp64\www\tienda2\index.php:96
+Stack trace:
+#0 {main}
+  thrown in C:\wamp64\www\tienda2\index.php on line 96
+[01-Mar-2026 20:49:02 UTC] PHP Warning:  Undefined array key "direccion" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 162
+[01-Mar-2026 20:49:02 UTC] PHP Stack trace:
+[01-Mar-2026 20:49:02 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[01-Mar-2026 20:49:02 UTC] PHP   2. AdminController->actualizarUsuario() C:\wamp64\www\tienda2\index.php:104
+[01-Mar-2026 20:49:02 UTC] PHP Warning:  Undefined array key "telefono" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 162
+[01-Mar-2026 20:49:02 UTC] PHP Stack trace:
+[01-Mar-2026 20:49:02 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[01-Mar-2026 20:49:02 UTC] PHP   2. AdminController->actualizarUsuario() C:\wamp64\www\tienda2\index.php:104
+[01-Mar-2026 20:49:02 UTC] PHP Warning:  Undefined array key "password" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 162
+[01-Mar-2026 20:49:02 UTC] PHP Stack trace:
+[01-Mar-2026 20:49:02 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[01-Mar-2026 20:49:02 UTC] PHP   2. AdminController->actualizarUsuario() C:\wamp64\www\tienda2\index.php:104
+[01-Mar-2026 20:49:45 UTC] PHP Warning:  Undefined array key "descripcion" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 224
+[01-Mar-2026 20:49:45 UTC] PHP Stack trace:
+[01-Mar-2026 20:49:45 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[01-Mar-2026 20:49:45 UTC] PHP   2. AdminController->actualizarProducto() C:\wamp64\www\tienda2\index.php:104
+[02-Mar-2026 18:19:04 UTC] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\wamp64\www\tienda2\index.php:103
+Stack trace:
+#0 {main}
+  thrown in C:\wamp64\www\tienda2\index.php on line 103
+[02-Mar-2026 18:39:33 UTC] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\wamp64\www\tienda2\views\auth\login.php on line 85
+[02-Mar-2026 18:40:06 UTC] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\wamp64\www\tienda2\views\auth\login.php on line 85
+[02-Mar-2026 20:20:40 UTC] PHP Warning:  require_once(views/layout/header.php): Failed to open stream: No such file or directory in C:\wamp64\www\tienda2\views\admin\pedidos.php on line 1
+[02-Mar-2026 20:20:40 UTC] PHP Stack trace:
+[02-Mar-2026 20:20:40 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[02-Mar-2026 20:20:40 UTC] PHP   2. AdminController->pedidos() C:\wamp64\www\tienda2\index.php:106
+[02-Mar-2026 20:20:40 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\AdminController.php:248
+[02-Mar-2026 20:20:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'views/layout/header.php' (include_path='.;C:\php\pear') in C:\wamp64\www\tienda2\views\admin\pedidos.php:1
+Stack trace:
+#0 C:\wamp64\www\tienda2\controllers\AdminController.php(248): require_once()
+#1 C:\wamp64\www\tienda2\index.php(106): AdminController->pedidos()
+#2 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\pedidos.php on line 1
+[02-Mar-2026 20:57:07 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\wamp64\www\tienda2\config\helper.php on line 135
+[02-Mar-2026 20:58:44 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\wamp64\www\tienda2\config\helper.php on line 135
+[02-Mar-2026 21:06:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function check_csrf() in C:\wamp64\www\tienda2\controllers\AdminController.php:168
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(106): AdminController->desbloquearUsuario()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\AdminController.php on line 168
+[02-Mar-2026 21:10:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function check_csrf() in C:\wamp64\www\tienda2\controllers\TiendaController.php:115
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(106): TiendaController->procesarCompra()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 115
+[02-Mar-2026 21:10:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function check_csrf() in C:\wamp64\www\tienda2\controllers\TiendaController.php:115
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(106): TiendaController->procesarCompra()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 115
+[02-Mar-2026 21:13:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function enviarCorreoReal() in C:\wamp64\www\tienda2\controllers\TiendaController.php:173
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(106): TiendaController->procesarCompra()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 173
+[02-Mar-2026 21:15:16 UTC] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in C:\wamp64\www\tienda2\config\helper.php:56
+Stack trace:
+#0 C:\wamp64\www\tienda2\config\helper.php(56): number_format('assets/uploads/...', 2)
+#1 C:\wamp64\www\tienda2\config\helper.php(32): enviarFacturaCorreo('mauriciofiguero...', '\xC2\xA1Tu orden #36 ...', '<h3 style="colo...', 'assets/uploads/...', Array, 'N/A')
+#2 C:\wamp64\www\tienda2\controllers\TiendaController.php(173): enviarCorreoReal('mauriciofiguero...', '\xC2\xA1Tu orden #36 ...', '<h3 style="colo...', 'assets/uploads/...')
+#3 C:\wamp64\www\tienda2\index.php(106): TiendaController->procesarCompra()
+#4 {main}
+  thrown in C:\wamp64\www\tienda2\config\helper.php on line 56
+[02-Mar-2026 21:19:27 UTC] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\wamp64\www\tienda2\config\helper.php on line 142
+[02-Mar-2026 21:19:27 UTC] PHP Stack trace:
+[02-Mar-2026 21:19:27 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[02-Mar-2026 21:19:27 UTC] PHP   2. TiendaController->procesarCompra() C:\wamp64\www\tienda2\index.php:106
+[02-Mar-2026 21:19:27 UTC] PHP   3. enviarCorreoReal($email = 'mauriciofigueroa172@gmail.com', $nombre = '¡Tu orden #37 está confirmada!', $id_pedido = '<h3 style="color:#0ea5e9;">¡Gracias por tu compra, admin!</h3><p>Tu orden por <b>$299.99</b> ha sido procesada con éxito (Transferencia Bancaria).</p><p><b>Revisa el archivo PDF adjunto a este correo para ver tu recibo detallado.</b></p>', $total = 'assets/uploads/factura_37.pdf', $detalles = *uninitialized*, $metodo = *uninitialized*) C:\wamp64\www\tienda2\controllers\TiendaController.php:173
+[02-Mar-2026 21:19:27 UTC] PHP   4. enviarFacturaCorreo($email_cliente = 'mauriciofigueroa172@gmail.com', $nombre_cliente = '¡Tu orden #37 está confirmada!', $id_pedido = '<h3 style="color:#0ea5e9;">¡Gracias por tu compra, admin!</h3><p>Tu orden por <b>$299.99</b> ha sido procesada con éxito (Transferencia Bancaria).</p><p><b>Revisa el archivo PDF adjunto a este correo para ver tu recibo detallado.</b></p>', $total = 'assets/uploads/factura_37.pdf', $detalles = [], $metodo_pago = 'N/A') C:\wamp64\www\tienda2\config\helper.php:42
+[02-Mar-2026 21:19:27 UTC] PHP   5. mail($to = 'mauriciofigueroa172@gmail.com', $subject = '📄 FACTURA COMERCIAL - Orden #00000 - TechStore', $message = '\r\n    <html>\r\n    <body style=\'background:#f1f5f9;padding:20px;font-family:Courier New, Courier, monospace;\'>\r\n\r\n        <div style=\'max-width:600px;margin:0 auto;background:white;border:1px solid #cbd5e1;padding:40px;border-radius:10px;\'>\r\n\r\n            <div style=\'text-align:center;border-bottom:2px solid #000;padding-bottom:20px;margin-bottom:20px;\'>\r\n                <h1 style=\'margin:0;font-family:sans-serif;\'>\r\n                    Tech<span style=\'color:#0ea5e9;\'>Store</span>\r\n                </h1>\r\n  '..., $additional_headers = 'MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nFrom: TechStore <soporte@techstore.com>\r\n') C:\wamp64\www\tienda2\config\helper.php:142
+[02-Mar-2026 21:19:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function registrarLog() in C:\wamp64\www\tienda2\controllers\TiendaController.php:175
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(106): TiendaController->procesarCompra()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 175
+[02-Mar-2026 21:20:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function registrarLog() in C:\wamp64\www\tienda2\controllers\TiendaController.php:175
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(106): TiendaController->procesarCompra()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 175
+[03-Mar-2026 18:29:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function registrarLog() in C:\wamp64\www\tienda2\controllers\TiendaController.php:175
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(106): TiendaController->procesarCompra()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 175
+[03-Mar-2026 18:31:35 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function enviarCorreoReal(), 3 passed in C:\wamp64\www\tienda2\controllers\AdminController.php on line 255 and at least 4 expected in C:\wamp64\www\tienda2\config\helper.php:20
+Stack trace:
+#0 C:\wamp64\www\tienda2\controllers\AdminController.php(255): enviarCorreoReal('mauriciofiguero...', 'Actualizaci\xC3\xB3n ...', '<h3>Hola admin,...')
+#1 C:\wamp64\www\tienda2\index.php(106): AdminController->actualizarPedido()
+#2 {main}
+  thrown in C:\wamp64\www\tienda2\config\helper.php on line 20
+[03-Mar-2026 18:34:13 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function enviarCorreoReal(), 3 passed in C:\wamp64\www\tienda2\controllers\AdminController.php on line 255 and at least 4 expected in C:\wamp64\www\tienda2\config\helper.php:20
+Stack trace:
+#0 C:\wamp64\www\tienda2\controllers\AdminController.php(255): enviarCorreoReal('mauriciofiguero...', 'Actualizaci\xC3\xB3n ...', '<h3>Hola admin,...')
+#1 C:\wamp64\www\tienda2\index.php(106): AdminController->actualizarPedido()
+#2 {main}
+  thrown in C:\wamp64\www\tienda2\config\helper.php on line 20
+[03-Mar-2026 18:39:26 UTC] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\wamp64\www\tienda2\config\helper.php on line 90
+[03-Mar-2026 18:39:26 UTC] PHP Stack trace:
+[03-Mar-2026 18:39:26 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 18:39:26 UTC] PHP   2. TiendaController->procesarCompra() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 18:39:26 UTC] PHP   3. enviarCorreoReal($email = 'mauriciofigueroa172@gmail.com', $asunto = '¡Tu orden #41 está confirmada!', $mensaje_html = '<h3 style="color:#0ea5e9;">¡Gracias por tu compra, admin!</h3><p>Tu orden por <b>$299.99</b> ha sido procesada con éxito (Transferencia Bancaria).</p><p><b>Revisa el archivo PDF adjunto a este correo para ver tu recibo detallado.</b></p>', $ruta_adjunto = 'assets/uploads/factura_41.pdf') C:\wamp64\www\tienda2\controllers\TiendaController.php:173
+[03-Mar-2026 18:39:26 UTC] PHP   4. mail($to = 'mauriciofigueroa172@gmail.com', $subject = '¡Tu orden #41 está confirmada!', $message = '--519a63b0d0971103b275016c094a272d\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: 7bit\r\n\r\n<html><body style=\'font-family:monospace; padding:20px; background:#f1f5f9;\'><div style=\'max-width:600px; margin:0 auto; background:white; padding:30px; border:1px solid #cbd5e1;\'><h2 align=\'center\' style=\'background:#0f172a; color:white; padding:10px;\'>TechStore - FACTURA COMERCIAL</h2><p><b>Orden:</b> #41</p><p><b>Método de Pago:</b> Transferencia Bancaria</p><table width=\'100%\' style=\'border-co'..., $additional_headers = 'MIME-Version: 1.0\r\nFrom: TechStore <soporte@techstore.com>\r\nContent-Type: multipart/mixed; boundary="519a63b0d0971103b275016c094a272d"\r\n') C:\wamp64\www\tienda2\config\helper.php:90
+[03-Mar-2026 18:42:33 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in C:\wamp64\www\tienda2\config\helper.php:42
+Stack trace:
+#0 C:\wamp64\www\tienda2\controllers\TiendaController.php(173): enviarCorreoReal('mauriciofiguero...', '\xC2\xA1Tu orden #42 ...', '<h3 style="colo...', 'assets/uploads/...')
+#1 C:\wamp64\www\tienda2\index.php(106): TiendaController->procesarCompra()
+#2 {main}
+  thrown in C:\wamp64\www\tienda2\config\helper.php on line 42
+[03-Mar-2026 18:42:45 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in C:\wamp64\www\tienda2\config\helper.php:42
+Stack trace:
+#0 C:\wamp64\www\tienda2\controllers\TiendaController.php(173): enviarCorreoReal('mauriciofiguero...', '\xC2\xA1Tu orden #43 ...', '<h3 style="colo...', 'assets/uploads/...')
+#1 C:\wamp64\www\tienda2\index.php(106): TiendaController->procesarCompra()
+#2 {main}
+  thrown in C:\wamp64\www\tienda2\config\helper.php on line 42
+[03-Mar-2026 18:54:57 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 55
+[03-Mar-2026 18:54:57 UTC] PHP Stack trace:
+[03-Mar-2026 18:54:57 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 18:54:57 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 18:54:57 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:111
+[03-Mar-2026 18:58:15 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 55
+[03-Mar-2026 18:58:15 UTC] PHP Stack trace:
+[03-Mar-2026 18:58:15 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 18:58:15 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 18:58:15 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:111
+[03-Mar-2026 19:09:16 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 55
+[03-Mar-2026 19:09:16 UTC] PHP Stack trace:
+[03-Mar-2026 19:09:16 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 19:09:16 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 19:09:16 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:111
+[03-Mar-2026 19:10:28 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 55
+[03-Mar-2026 19:10:28 UTC] PHP Stack trace:
+[03-Mar-2026 19:10:28 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 19:10:28 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 19:10:28 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:111
+[03-Mar-2026 19:16:16 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 55
+[03-Mar-2026 19:16:16 UTC] PHP Stack trace:
+[03-Mar-2026 19:16:16 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 19:16:16 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 19:16:16 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:111
+[03-Mar-2026 19:22:15 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 55
+[03-Mar-2026 19:22:15 UTC] PHP Stack trace:
+[03-Mar-2026 19:22:15 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 19:22:15 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 19:22:15 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:111
+[03-Mar-2026 19:27:08 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 116
+[03-Mar-2026 19:27:08 UTC] PHP Stack trace:
+[03-Mar-2026 19:27:08 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 19:27:08 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 19:27:08 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:111
+[03-Mar-2026 19:44:56 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 55
+[03-Mar-2026 19:44:56 UTC] PHP Stack trace:
+[03-Mar-2026 19:44:56 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 19:44:56 UTC] PHP   2. AdminController->dashboard() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 19:44:56 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\AdminController.php:29
+[03-Mar-2026 19:51:36 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 55
+[03-Mar-2026 19:51:36 UTC] PHP Stack trace:
+[03-Mar-2026 19:51:36 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 19:51:36 UTC] PHP   2. AdminController->dashboard() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 19:51:36 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\AdminController.php:29
+[03-Mar-2026 19:54:04 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 55
+[03-Mar-2026 19:54:04 UTC] PHP Stack trace:
+[03-Mar-2026 19:54:04 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 19:54:04 UTC] PHP   2. AdminController->dashboard() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 19:54:04 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\AdminController.php:29
+[03-Mar-2026 19:54:06 UTC] PHP Warning:  Undefined array key "csrf_token" in C:\wamp64\www\tienda2\views\admin\usuarios.php on line 55
+[03-Mar-2026 19:54:06 UTC] PHP Stack trace:
+[03-Mar-2026 19:54:06 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 19:54:06 UTC] PHP   2. AdminController->usuarios() C:\wamp64\www\tienda2\index.php:106
+[03-Mar-2026 19:54:06 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\AdminController.php:133
+[03-Mar-2026 21:58:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'fecha_registro' in 'where clause' in C:\wamp64\www\tienda2\views\admin\dashboard.php:21
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(21): mysqli->query('SELECT COUNT(*)...')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 21
+[03-Mar-2026 22:01:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.fecha_pedido' in 'field list' in C:\wamp64\www\tienda2\views\admin\dashboard.php:25
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(25): mysqli->query('\n    SELECT p.i...')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 25
+[03-Mar-2026 22:03:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'tienda_moderna.detalle_pedidos' doesn't exist in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:03:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'tienda_moderna.detalle_pedidos' doesn't exist in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:03:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'tienda_moderna.detalle_pedidos' doesn't exist in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:03:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'tienda_moderna.detalle_pedidos' doesn't exist in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:03:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'tienda_moderna.detalle_pedidos' doesn't exist in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:03:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'tienda_moderna.detalle_pedidos' doesn't exist in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:03:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'tienda_moderna.detalle_pedidos' doesn't exist in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:04:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'dp.producto_id' in 'on clause' in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:04:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'dp.producto_id' in 'on clause' in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:04:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'dp.producto_id' in 'on clause' in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:04:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'dp.producto_id' in 'on clause' in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:04:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'dp.producto_id' in 'on clause' in C:\wamp64\www\tienda2\views\admin\dashboard.php:35
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(35): mysqli->query('\n    SELECT pr....')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 35
+[03-Mar-2026 22:06:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\wamp64\www\tienda2\views\admin\dashboard.php:62
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(62): mysqli->query('SELECT COUNT(DI...')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 62
+[03-Mar-2026 22:06:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\wamp64\www\tienda2\views\admin\dashboard.php:62
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(62): mysqli->query('SELECT COUNT(DI...')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 62
+[03-Mar-2026 22:06:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\wamp64\www\tienda2\views\admin\dashboard.php:62
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(62): mysqli->query('SELECT COUNT(DI...')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 62
+[03-Mar-2026 22:06:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\wamp64\www\tienda2\views\admin\dashboard.php:62
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\admin\dashboard.php(62): mysqli->query('SELECT COUNT(DI...')
+#1 C:\wamp64\www\tienda2\controllers\AdminController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(107): AdminController->dashboard()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\admin\dashboard.php on line 62
+[03-Mar-2026 22:49:08 UTC] PHP Warning:  Undefined array key "descripcion" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 224
+[03-Mar-2026 22:49:08 UTC] PHP Stack trace:
+[03-Mar-2026 22:49:08 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 22:49:08 UTC] PHP   2. AdminController->actualizarProducto() C:\wamp64\www\tienda2\index.php:157
+[03-Mar-2026 23:15:44 UTC] PHP Parse error:  syntax error, unexpected token "catch", expecting "function" or "const" in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 328
+[03-Mar-2026 23:56:05 UTC] PHP Warning:  Undefined array key "descripcion" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 224
+[03-Mar-2026 23:56:05 UTC] PHP Stack trace:
+[03-Mar-2026 23:56:05 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[03-Mar-2026 23:56:05 UTC] PHP   2. AdminController->actualizarProducto() C:\wamp64\www\tienda2\index.php:157
+[05-Mar-2026 00:37:57 UTC] PHP Warning:  Undefined array key "descripcion" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 224
+[05-Mar-2026 00:37:57 UTC] PHP Stack trace:
+[05-Mar-2026 00:37:57 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 00:37:57 UTC] PHP   2. AdminController->actualizarProducto() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 00:54:22 UTC] PHP Warning:  Undefined variable $productos_json in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php on line 267
+[05-Mar-2026 00:54:22 UTC] PHP Stack trace:
+[05-Mar-2026 00:54:22 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 00:54:22 UTC] PHP   2. TiendaController->inicio() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 00:54:22 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:29
+[05-Mar-2026 00:54:22 UTC] PHP   4. require_once() C:\wamp64\www\tienda2\views\tienda\inicio.php:777
+[05-Mar-2026 00:54:29 UTC] PHP Warning:  Undefined variable $productos_json in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php on line 267
+[05-Mar-2026 00:54:29 UTC] PHP Stack trace:
+[05-Mar-2026 00:54:29 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 00:54:29 UTC] PHP   2. TiendaController->inicio() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 00:54:29 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:29
+[05-Mar-2026 00:54:29 UTC] PHP   4. require_once() C:\wamp64\www\tienda2\views\tienda\inicio.php:777
+[05-Mar-2026 00:55:52 UTC] PHP Warning:  Undefined variable $productos_json in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php on line 266
+[05-Mar-2026 00:55:52 UTC] PHP Stack trace:
+[05-Mar-2026 00:55:52 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 00:55:52 UTC] PHP   2. TiendaController->inicio() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 00:55:52 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:29
+[05-Mar-2026 00:55:52 UTC] PHP   4. require_once() C:\wamp64\www\tienda2\views\tienda\inicio.php:777
+[05-Mar-2026 00:56:48 UTC] PHP Warning:  Undefined variable $productos_json in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php on line 266
+[05-Mar-2026 00:56:48 UTC] PHP Stack trace:
+[05-Mar-2026 00:56:48 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 00:56:48 UTC] PHP   2. TiendaController->inicio() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 00:56:48 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:29
+[05-Mar-2026 00:56:48 UTC] PHP   4. require_once() C:\wamp64\www\tienda2\views\tienda\inicio.php:776
+[05-Mar-2026 01:02:36 UTC] PHP Warning:  Undefined variable $productos_json in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php on line 266
+[05-Mar-2026 01:02:36 UTC] PHP Stack trace:
+[05-Mar-2026 01:02:36 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 01:02:36 UTC] PHP   2. TiendaController->inicio() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 01:02:36 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:29
+[05-Mar-2026 01:02:36 UTC] PHP   4. require_once() C:\wamp64\www\tienda2\views\tienda\inicio.php:776
+[05-Mar-2026 01:03:10 UTC] PHP Warning:  require_once(/config/db.php): Failed to open stream: No such file or directory in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php on line 8
+[05-Mar-2026 01:03:10 UTC] PHP Stack trace:
+[05-Mar-2026 01:03:10 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 01:03:10 UTC] PHP   2. TiendaController->inicio() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 01:03:10 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:29
+[05-Mar-2026 01:03:10 UTC] PHP   4. require_once() C:\wamp64\www\tienda2\views\tienda\inicio.php:776
+[05-Mar-2026 01:03:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/config/db.php' (include_path='.;C:\php\pear') in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php:8
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\tienda\inicio.php(776): require_once()
+#1 C:\wamp64\www\tienda2\controllers\TiendaController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(158): TiendaController->inicio()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php on line 8
+[05-Mar-2026 01:03:24 UTC] PHP Warning:  require_once(../../config/db.php): Failed to open stream: No such file or directory in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php on line 8
+[05-Mar-2026 01:03:24 UTC] PHP Stack trace:
+[05-Mar-2026 01:03:24 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 01:03:24 UTC] PHP   2. TiendaController->inicio() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 01:03:24 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:29
+[05-Mar-2026 01:03:24 UTC] PHP   4. require_once() C:\wamp64\www\tienda2\views\tienda\inicio.php:776
+[05-Mar-2026 01:03:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../config/db.php' (include_path='.;C:\php\pear') in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php:8
+Stack trace:
+#0 C:\wamp64\www\tienda2\views\tienda\inicio.php(776): require_once()
+#1 C:\wamp64\www\tienda2\controllers\TiendaController.php(29): require_once('C:\\wamp64\\www\\t...')
+#2 C:\wamp64\www\tienda2\index.php(158): TiendaController->inicio()
+#3 {main}
+  thrown in C:\wamp64\www\tienda2\views\partials\chatbot_widget.php on line 8
+[05-Mar-2026 01:14:17 UTC] Chatbot BD error: Unknown column 'categoria' in 'field list'
+[05-Mar-2026 01:15:47 UTC] Chatbot BD error: Unknown column 'categoria' in 'field list'
+[05-Mar-2026 01:54:27 UTC] PHP Warning:  Undefined array key "id" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 231
+[05-Mar-2026 01:54:27 UTC] PHP Stack trace:
+[05-Mar-2026 01:54:27 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 01:54:27 UTC] PHP   2. AdminController->eliminarProducto() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 01:54:27 UTC] PHP Warning:  Undefined array key "id" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 232
+[05-Mar-2026 01:54:27 UTC] PHP Stack trace:
+[05-Mar-2026 01:54:27 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 01:54:27 UTC] PHP   2. AdminController->eliminarProducto() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 01:54:31 UTC] PHP Warning:  Undefined array key "id" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 231
+[05-Mar-2026 01:54:31 UTC] PHP Stack trace:
+[05-Mar-2026 01:54:31 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 01:54:31 UTC] PHP   2. AdminController->eliminarProducto() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 01:54:31 UTC] PHP Warning:  Undefined array key "id" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 232
+[05-Mar-2026 01:54:31 UTC] PHP Stack trace:
+[05-Mar-2026 01:54:31 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 01:54:31 UTC] PHP   2. AdminController->eliminarProducto() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 03:09:30 UTC] PHP Warning:  Undefined array key "direccion" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 162
+[05-Mar-2026 03:09:30 UTC] PHP Stack trace:
+[05-Mar-2026 03:09:30 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 03:09:30 UTC] PHP   2. AdminController->actualizarUsuario() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 03:09:30 UTC] PHP Warning:  Undefined array key "telefono" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 162
+[05-Mar-2026 03:09:30 UTC] PHP Stack trace:
+[05-Mar-2026 03:09:30 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 03:09:30 UTC] PHP   2. AdminController->actualizarUsuario() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 03:09:30 UTC] PHP Warning:  Undefined array key "password" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 162
+[05-Mar-2026 03:09:30 UTC] PHP Stack trace:
+[05-Mar-2026 03:09:30 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 03:09:30 UTC] PHP   2. AdminController->actualizarUsuario() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 03:09:37 UTC] PHP Warning:  Undefined array key "direccion" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 162
+[05-Mar-2026 03:09:37 UTC] PHP Stack trace:
+[05-Mar-2026 03:09:37 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 03:09:37 UTC] PHP   2. AdminController->actualizarUsuario() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 03:09:37 UTC] PHP Warning:  Undefined array key "telefono" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 162
+[05-Mar-2026 03:09:37 UTC] PHP Stack trace:
+[05-Mar-2026 03:09:37 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 03:09:37 UTC] PHP   2. AdminController->actualizarUsuario() C:\wamp64\www\tienda2\index.php:158
+[05-Mar-2026 03:09:37 UTC] PHP Warning:  Undefined array key "password" in C:\wamp64\www\tienda2\controllers\AdminController.php on line 162
+[05-Mar-2026 03:09:37 UTC] PHP Stack trace:
+[05-Mar-2026 03:09:37 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[05-Mar-2026 03:09:37 UTC] PHP   2. AdminController->actualizarUsuario() C:\wamp64\www\tienda2\index.php:158
+[09-Mar-2026 21:30:22 UTC] PHP Warning:  Undefined array key "carrito" in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 104
+[09-Mar-2026 21:30:22 UTC] PHP Stack trace:
+[09-Mar-2026 21:30:22 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[09-Mar-2026 21:30:22 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:163
+[09-Mar-2026 21:30:22 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:214
+[09-Mar-2026 21:30:22 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 104
+[09-Mar-2026 21:30:22 UTC] PHP Stack trace:
+[09-Mar-2026 21:30:22 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[09-Mar-2026 21:30:22 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:163
+[09-Mar-2026 21:30:22 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:214
+[20-Mar-2026 20:08:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method TiendaController::obtenerTokenWompi() in C:\wamp64\www\tienda2\controllers\TiendaController.php:633
+Stack trace:
+#0 C:\wamp64\www\tienda2\index.php(166): TiendaController->iniciarWompi()
+#1 {main}
+  thrown in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 633
+[20-Mar-2026 20:10:01 UTC] PHP Parse error:  syntax error, unexpected token "private" in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 794
+[20-Mar-2026 20:10:02 UTC] PHP Parse error:  syntax error, unexpected token "private" in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 794
+[20-Mar-2026 20:58:34 UTC] PHP Warning:  Undefined array key "carrito" in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 148
+[20-Mar-2026 20:58:34 UTC] PHP Stack trace:
+[20-Mar-2026 20:58:34 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 20:58:34 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 20:58:34 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:219
+[20-Mar-2026 20:58:34 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in C:\wamp64\www\tienda2\views\tienda\checkout.php on line 148
+[20-Mar-2026 20:58:34 UTC] PHP Stack trace:
+[20-Mar-2026 20:58:34 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 20:58:34 UTC] PHP   2. TiendaController->checkout() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 20:58:34 UTC] PHP   3. require_once() C:\wamp64\www\tienda2\controllers\TiendaController.php:219
+[20-Mar-2026 21:16:39 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:16:39 UTC] PHP Stack trace:
+[20-Mar-2026 21:16:39 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:16:39 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 21:16:41 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:16:41 UTC] PHP Stack trace:
+[20-Mar-2026 21:16:41 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:16:41 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 21:16:59 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:16:59 UTC] PHP Stack trace:
+[20-Mar-2026 21:16:59 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:16:59 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 21:17:05 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:17:05 UTC] PHP Stack trace:
+[20-Mar-2026 21:17:05 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:17:05 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 21:17:11 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:17:11 UTC] PHP Stack trace:
+[20-Mar-2026 21:17:11 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:17:11 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 21:17:17 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:17:17 UTC] PHP Stack trace:
+[20-Mar-2026 21:17:17 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:17:17 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 21:17:23 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:17:23 UTC] PHP Stack trace:
+[20-Mar-2026 21:17:23 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:17:23 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 21:17:29 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:17:29 UTC] PHP Stack trace:
+[20-Mar-2026 21:17:29 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:17:29 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 21:17:36 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:17:36 UTC] PHP Stack trace:
+[20-Mar-2026 21:17:36 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:17:36 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
+[20-Mar-2026 21:17:39 UTC] PHP Warning:  Undefined variable $data in C:\wamp64\www\tienda2\controllers\TiendaController.php on line 654
+[20-Mar-2026 21:17:39 UTC] PHP Stack trace:
+[20-Mar-2026 21:17:39 UTC] PHP   1. {main}() C:\wamp64\www\tienda2\index.php:0
+[20-Mar-2026 21:17:39 UTC] PHP   2. TiendaController->verificarPagoAjax() C:\wamp64\www\tienda2\index.php:169
